@@ -20,5 +20,5 @@
 ### Environment & Tooling
 - **Languages:** C++17, ISO C, Python 3.x, Markdown
 - **Platforms:** Linux, Windows
-- **Paradigms:** Modular architecture, Terminal-first, Minimal dependency s/w
+- **Paradigms:** Modular architecture, Terminal-first, Minimal dependency software
 - **Utilities:** GNU Make Build Systems, Git, VSCode, Neovim
