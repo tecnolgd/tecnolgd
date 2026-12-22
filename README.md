@@ -9,7 +9,6 @@
 ### Core Focus  
 - Terminal tools / Developer tools
 - High-Performance infrastructure & low-level systems
-- Markdown-based Documentation
 
 ### Notable Projects
 - [**TermiFlow**](https://github.com/tecnolgd/TermiFlow)
